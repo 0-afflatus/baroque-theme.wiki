@@ -16,4 +16,4 @@ Issues relating to DFSG compliance are welcomed.
 
 # Screenshots
 
-Will be forthcoming.
+![Baroque theme preview](https://github.com/0-afflatus/baroque-theme/blob/master/preview.png)
